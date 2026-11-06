@@ -1,5 +1,5 @@
 {
-  "version": "0.4.55",
-  "url": "https://github.com/efectak/rux-takvim/releases/tag/hub-v0.4.55",
-  "notes": "Açık temada okunmayan yazılar giderildi (Post ve tüm Hub), yeni Yeşil tema, takvimde yeni GÖRÜŞME türü (sabah + 1 saat önce hatırlatma, yarın özeti). Güncelle'ye bas, yönetici iznine Evet de."
+  "version": "0.4.65",
+  "url": "https://github.com/efectak/rux-takvim/releases/tag/hub-v0.4.65",
+  "notes": "Yeni üst menü (Kütüphane, Atölye, Çalışma, Yönetim), merkezi arama (/ ya da Ctrl+K), yeni Ana Sayfa ve Klasik müze salonu (Ayarlar'dan Klasik/Modern seçilir), Konuşma ve Tipografi Atölyeleri, katalogsuz açılış. Güncelle'ye bas, yönetici iznine Evet de."
 }

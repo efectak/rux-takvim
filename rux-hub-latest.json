@@ -1,5 +1,5 @@
 {
-  "version": "0.4.65",
-  "url": "https://github.com/efectak/rux-takvim/releases/tag/hub-v0.4.65",
-  "notes": "Yeni üst menü (Kütüphane, Atölye, Çalışma, Yönetim), merkezi arama (/ ya da Ctrl+K), yeni Ana Sayfa ve Klasik müze salonu (Ayarlar'dan Klasik/Modern seçilir), Konuşma ve Tipografi Atölyeleri, katalogsuz açılış. Güncelle'ye bas, yönetici iznine Evet de."
+  "version": "0.4.74",
+  "url": "https://github.com/efectak/rux-takvim/releases/tag/hub-v0.4.74",
+  "notes": "Ekip takvimi artık bir iki saniyede güncellenir ve silinen iş geri gelmez. Müşteriye telefon ve Instagram eklenir. Post Atölyesi'nde hazırlanan post takvimdeki işe bağlanır, paylaşırken görsel hazır gelir. Aramaya \"yarın 14:30 çekim\" yazınca iş açılır. İki görünüm var: Klasik ve Modern. LUT, Looks ve fikir üretme kalktı. Güncelle'ye bas, yönetici iznine Evet de; sonra Efe'den ekip anahtarını alıp gir, yoksa takvim eski kalır."
 }
